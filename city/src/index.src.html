@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jiē</title>
+<meta name="claude:search" content="A life simulation game for learning to read Chinese. The player walks around an isometric city street, orders from Chinese menus, shops, delivers takeaway and rides the metro by reading signs, and taps any word for pinyin and meaning.">
+<style>
+@@include style.css
+</style></head><body>
+<div id="load"><span lang="zh-CN">街</span></div>
+<canvas id="world" aria-label="City street"></canvas>
+<div id="top"><div id="clock"></div><div id="money"></div><div id="needs"></div></div>
+<div id="task" hidden></div>
+<div id="dock"><button id="bbk" aria-label="Words"></button><button id="bbag" aria-label="Bag"></button><button id="bph" aria-label="Phone"></button></div>
+<div id="scene"><canvas id="art" aria-hidden="true"></canvas><button id="leave" class="ic close" aria-label="Leave"></button><div id="body"></div></div>
+<div id="dim"></div><div id="sheet" role="dialog"></div><div id="pop" role="dialog"></div><div id="toasts" role="status"></div>
+<script>{
+const DICT=__DICT__,CHARS=__CHARS__;
+@@include js/00-content.js
+@@include js/01-store.js
+@@include js/02-words.js
+@@include js/03-world.js
+@@include js/04-street.js
+@@include js/05-ui.js
+@@include js/06-places.js
+@@include js/07-metro.js
+@@include js/08-home.js
+$('bbk').innerHTML=I.book;$('leave').innerHTML=I.x;
+@@include js/09-boot.js
+}</script>
+</body></html>

@@ -1,0 +1,582 @@
+{
+"一点": [
+"yī diǎn",
+"a little; a bit"
+],
+"东门": [
+"dōng mén",
+"east gate"
+],
+"西门": [
+"xī mén",
+"west gate"
+],
+"南门": [
+"nán mén",
+"south gate"
+],
+"北门": [
+"běi mén",
+"north gate"
+],
+"了": [
+"le",
+"(shows that something has happened or changed)"
+],
+"吗": [
+"ma",
+"(turns a sentence into a yes/no question)"
+],
+"吧": [
+"ba",
+"(suggestion: let us, how about)"
+],
+"呢": [
+"ne",
+"(and what about …?)"
+],
+"的": [
+"de",
+"(links a description or owner to a noun)"
+],
+"住在": [
+"zhù zài",
+"to live in; to live at"
+],
+"你好": [
+"nǐ hǎo",
+"hello"
+],
+"关门": [
+"guān mén",
+"to close; closed"
+],
+"开门": [
+"kāi mén",
+"to open; open"
+],
+"咖啡馆": [
+"kā fēi guǎn",
+"coffee shop; café"
+],
+"小李": [
+"Xiǎo Lǐ",
+"Xiao Li (a name)"
+],
+"换乘": [
+"huàn chéng",
+"to change (trains or lines)"
+],
+"星期一": [
+"xīng qī yī",
+"Monday"
+],
+"星期二": [
+"xīng qī èr",
+"Tuesday"
+],
+"星期三": [
+"xīng qī sān",
+"Wednesday"
+],
+"星期四": [
+"xīng qī sì",
+"Thursday"
+],
+"星期五": [
+"xīng qī wǔ",
+"Friday"
+],
+"星期六": [
+"xīng qī liù",
+"Saturday"
+],
+"星期天": [
+"xīng qī tiān",
+"Sunday"
+],
+"橙子": [
+"chéng zi",
+"orange (fruit)"
+],
+"洗发水": [
+"xǐ fà shuǐ",
+"shampoo"
+],
+"牛肉": [
+"niú ròu",
+"beef"
+],
+"鸡肉": [
+"jī ròu",
+"chicken (meat)"
+],
+"看看": [
+"kàn kan",
+"to have a look"
+],
+"走走": [
+"zǒu zou",
+"to take a walk"
+],
+"肚子疼": [
+"dù zi téng",
+"stomach ache"
+],
+"袋子": [
+"dài zi",
+"bag"
+],
+"面馆": [
+"miàn guǎn",
+"noodle shop"
+],
+"下": [
+"xià",
+"next; down; below"
+],
+"个": [
+"gè",
+"(general measure word for things and people)"
+],
+"二": [
+"èr",
+"two; 2"
+],
+"三": [
+"sān",
+"three; 3"
+],
+"书店": [
+"shū diàn",
+"bookshop"
+],
+"你": [
+"nǐ",
+"you"
+],
+"元": [
+"yuán",
+"yuan (unit of money)"
+],
+"先": [
+"xiān",
+"first; before anything else"
+],
+"入口": [
+"rù kǒu",
+"entrance"
+],
+"出口": [
+"chū kǒu",
+"exit"
+],
+"出": [
+"chū",
+"to go out"
+],
+"包子": [
+"bāo zi",
+"steamed stuffed bun"
+],
+"可乐": [
+"kě lè",
+"cola"
+],
+"去": [
+"qù",
+"to go; to go to"
+],
+"右边": [
+"yòu bian",
+"right side"
+],
+"左边": [
+"zuǒ bian",
+"left side"
+],
+"号": [
+"hào",
+"number (of a building, a line, a day)"
+],
+"和平": [
+"hé píng",
+"peace"
+],
+"和": [
+"hé",
+"and; with"
+],
+"回": [
+"huí",
+"to go back; to return"
+],
+"坐": [
+"zuò",
+"to sit; to take (a bus, train, lift)"
+],
+"地铁": [
+"dì tiě",
+"metro; underground"
+],
+"地铁站": [
+"dì tiě zhàn",
+"metro station"
+],
+"外卖": [
+"wài mài",
+"takeaway food; delivery"
+],
+"够": [
+"gòu",
+"enough"
+],
+"大学": [
+"dà xué",
+"university"
+],
+"天": [
+"tiān",
+"day; sky"
+],
+"太": [
+"tài",
+"too (much); extremely"
+],
+"好": [
+"hǎo",
+"good; OK"
+],
+"家": [
+"jiā",
+"home; family"
+],
+"就": [
+"jiù",
+"then; just"
+],
+"层": [
+"céng",
+"floor; storey"
+],
+"往": [
+"wǎng",
+"towards"
+],
+"很": [
+"hěn",
+"very"
+],
+"快": [
+"kuài",
+"fast; quick"
+],
+"想": [
+"xiǎng",
+"to want to; to think; to miss"
+],
+"感冒": [
+"gǎn mào",
+"to have a cold; a cold"
+],
+"打": [
+"dǎ",
+"to make (a phone call); to hit"
+],
+"打包": [
+"dǎ bāo",
+"to take food away; to pack"
+],
+"找": [
+"zhǎo",
+"to look for"
+],
+"放": [
+"fàng",
+"to put; to place"
+],
+"敲": [
+"qiāo",
+"to knock"
+],
+"早": [
+"zǎo",
+"early"
+],
+"晴": [
+"qíng",
+"sunny; clear"
+],
+"机场": [
+"jī chǎng",
+"airport"
+],
+"来": [
+"lái",
+"to come"
+],
+"楼": [
+"lóu",
+"building; floor"
+],
+"次": [
+"cì",
+"time; occasion (as in \"three times\")"
+],
+"汤": [
+"tāng",
+"soup"
+],
+"点": [
+"diǎn",
+"o'clock"
+],
+"片": [
+"piàn",
+"tablet; slice (measure word for thin flat things)"
+],
+"牛奶": [
+"niú nǎi",
+"milk"
+],
+"王": [
+"Wáng",
+"Wang (a surname); king"
+],
+"电梯": [
+"diàn tī",
+"lift; elevator"
+],
+"画": [
+"huà",
+"picture; painting; to paint"
+],
+"真": [
+"zhēn",
+"really"
+],
+"票": [
+"piào",
+"ticket"
+],
+"第一": [
+"dì yī",
+"first"
+],
+"等": [
+"děng",
+"to wait for"
+],
+"米": [
+"mǐ",
+"rice (uncooked)"
+],
+"线": [
+"xiàn",
+"line (metro); thread"
+],
+"羊肉": [
+"yáng ròu",
+"lamb; mutton"
+],
+"老板": [
+"lǎo bǎn",
+"boss; shop owner"
+],
+"能": [
+"néng",
+"can; to be able to"
+],
+"花": [
+"huā",
+"flower"
+],
+"茶": [
+"chá",
+"tea"
+],
+"药": [
+"yào",
+"medicine"
+],
+"菜单": [
+"cài dān",
+"menu"
+],
+"草地": [
+"cǎo dì",
+"grass; lawn"
+],
+"要": [
+"yào",
+"to want; to need"
+],
+"见": [
+"jiàn",
+"to meet; to see"
+],
+"请": [
+"qǐng",
+"please; to invite"
+],
+"走": [
+"zǒu",
+"to walk; to leave"
+],
+"辣": [
+"là",
+"spicy; hot"
+],
+"还": [
+"hái",
+"still; yet"
+],
+"还是": [
+"hái shi",
+"or (in a question); still"
+],
+"这": [
+"zhè",
+"this"
+],
+"进": [
+"jìn",
+"to enter"
+],
+"送": [
+"sòng",
+"to deliver; to give"
+],
+"里": [
+"lǐ",
+"inside; in"
+],
+"钱": [
+"qián",
+"money"
+],
+"错": [
+"cuò",
+"wrong; mistake"
+],
+"阿姨": [
+"ā yí",
+"auntie (polite for a woman of your mother's age)"
+],
+"阴": [
+"yīn",
+"cloudy; overcast"
+],
+"面": [
+"miàn",
+"noodles"
+],
+"饭": [
+"fàn",
+"meal; cooked rice"
+],
+"食品": [
+"shí pǐn",
+"food"
+],
+"饿": [
+"è",
+"hungry"
+],
+"骑": [
+"qí",
+"to ride (a bike)"
+],
+"刮风": [
+"guā fēng",
+"windy; the wind blows"
+],
+"下雨": [
+"xià yǔ",
+"to rain; rainy"
+],
+"在": [
+"zài",
+"at; in; to be at; (action in progress)"
+],
+"晚": [
+"wǎn",
+"late; evening"
+],
+"停车": [
+"tíng chē",
+"to park; to stop a car"
+],
+"到": [
+"dào",
+"to arrive; to; until"
+],
+"给": [
+"gěi",
+"to give; for"
+],
+"前": [
+"qián",
+"before; in front"
+],
+"后": [
+"hòu",
+"after; behind"
+],
+"带": [
+"dài",
+"to take along; to bring"
+],
+"房东": [
+"fáng dōng",
+"landlord"
+],
+"酒店": [
+"jiǔ diàn",
+"hotel"
+],
+"米饭": [
+"mǐ fàn",
+"cooked rice"
+],
+"两": [
+"liǎng",
+"two (of something)"
+],
+"听": [
+"tīng",
+"to listen; to hear"
+],
+"国内": [
+"guó nèi",
+"domestic"
+],
+"伞": [
+"sǎn",
+"umbrella"
+],
+"有": [
+"yǒu",
+"to have; there is"
+],
+"不要": [
+"bù yào",
+"don't; not want"
+],
+"日用品": [
+"rì yòng pǐn",
+"household goods"
+],
+"零": [
+"líng",
+"zero"
+],
+"终点站": [
+"zhōng diǎn zhàn",
+"last stop; terminus"
+],
+"营业": [
+"yíng yè",
+"to be open for business"
+]
+}
